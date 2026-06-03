@@ -5,7 +5,7 @@
 # Or just see the README
 #
 # ----------------------------------------------------------------------
-site_name: APTrust Preservation Services
+site_name: Preservation Services Docs
 theme: material
 markdown_extensions:
   - attr_list
