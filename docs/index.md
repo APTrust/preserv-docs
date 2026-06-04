@@ -1,3 +1,10 @@
+---
+description: >
+  Technical reference for APTrust's backend preservation pipeline: ingest
+  workers, NSQ queues, Redis state storage, fixity checking, and restoration
+  workflows.
+---
+
 # APTrust Preservation Services
 
 Welcome to the official documentation for APTrust's preservation services, also called Preserv. This documentation is intended for people who will have to maintain Preserv and dig into its internals. These pages present an overview of the system's components, what they do, and how they fit together.
