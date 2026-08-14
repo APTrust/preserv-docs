@@ -1,3 +1,9 @@
+---
+description: >-
+  How Preserv restores files and objects, including Glacier retrieval, to
+  depositor restoration buckets in BagIt format.
+---
+
 # Restoration
 
 When a depositor requests file or object restoration by clicking the Restore button in the Registry, the Registry creates a restoration WorkItem and queues the WorkItem ID in one of the following NSQ topics:

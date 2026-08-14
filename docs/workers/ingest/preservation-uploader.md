@@ -1,3 +1,9 @@
+---
+description: >-
+  How Preserv copies files from the staging bucket into S3, Glacier, and
+  Wasabi preservation storage and records where they land.
+---
+
 # The Preservation Uploader
 
 The preservation uploader copies files from the S3 staging bucket to long-term preservation storage, which may be another S3 bucket, a Glacier vault, or a Wasabi bucket. (See [Preservation Buckets](/components/s3/#preservation-buckets) for details on where they are.)

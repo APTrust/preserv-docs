@@ -1,3 +1,9 @@
+---
+description: >-
+  The four components that make up APTrust Preservation Services: Redis, NSQ,
+  the Registry REST API, and S3 storage.
+---
+
 # Components
 
 Preservation Services (aka Preserv) consists of the following components. Click on any component name to find out more about it.

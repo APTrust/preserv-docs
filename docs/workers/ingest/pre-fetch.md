@@ -1,3 +1,9 @@
+---
+description: >-
+  The ingest_pre_fetch worker streams bags from receiving buckets to calculate
+  checksums and parse tag files and manifests.
+---
+
 # The Metadata Gatherer
 
 The metadata gatherer, ingest_pre_fetch, streams a bag from a depositor's receiving bucket though a series of functions to do the following:

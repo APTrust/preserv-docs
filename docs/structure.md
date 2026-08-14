@@ -1,3 +1,9 @@
+---
+description: >-
+  Guide to the directories and key files in the APTrust preservation-services
+  Go code repository.
+---
+
 # Code Structure
 
 The preservation services [code repository](https://github.com/APTrust/preservation-services){target=_blank} includes the following directories and files:

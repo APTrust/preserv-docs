@@ -1,3 +1,9 @@
+---
+description: >-
+  The final ingest worker deletes interim Redis data, staging files, and the
+  source bag, then marks the WorkItem complete.
+---
+
 # Cleanup
 
 After an ingest has been successfully recorded, the cleanup worker does the following:

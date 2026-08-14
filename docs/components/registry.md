@@ -1,3 +1,9 @@
+---
+description: >-
+  The Registry REST API supplies WorkItems, intellectual objects, generic
+  files, checksums, and Premis events to Preserv workers.
+---
+
 # Registry
 
 As far as Preserv is concerned, Registry is a REST API containing the following info.

@@ -1,3 +1,9 @@
+---
+description: >-
+  How Preserv identifies file formats with Siegfried and the PRONOM registry,
+  including extension matching fallbacks.
+---
+
 # The Format Identifier
 
 The format identifier uses [Siegfried](https://www.itforarchivists.com/siegfried){target=_blank} to identify file formats based on byte sequence signatures in the [PRONOM](http://www.nationalarchives.gov.uk/pronom/){target=_blank} registry.

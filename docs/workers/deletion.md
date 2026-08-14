@@ -1,3 +1,9 @@
+---
+description: >-
+  How the apt_delete worker removes approved files and objects from
+  preservation storage and records deletion Premis events.
+---
+
 # Deletion
 
 Depositors request deletions through the Registry UI. Once a deletion has been requested and approved by an institutional admin, the Registry creates a deletion WorkItem and pushes the WorkItem ID into NSQ's `delete_item` topic.

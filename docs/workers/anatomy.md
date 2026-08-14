@@ -1,3 +1,9 @@
+---
+description: >-
+  How a Preserv worker is assembled from a task definition file, a worker
+  policy file, and an app file with main().
+---
+
 # Anatomy of a Worker
 
 Most workers consist of three components:

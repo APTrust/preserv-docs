@@ -1,3 +1,9 @@
+---
+description: >-
+  How Preserv uses Redis/Elasticache to share interim object, file, and work
+  result data between ingest workers.
+---
+
 # Redis
 
 Preserv uses Redis (running as Elasticache in AWS) to hold interim processing data that is accessible to all ingest workers. The first worker in the ingest pipeline, `ingest_pre_fetch`, reads the contents of a tarred bag from an S3 receiving bucket and records metadata, including:

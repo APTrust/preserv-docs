@@ -1,5 +1,5 @@
 ---
-description: >
+description: >-
   Technical reference for APTrust's backend preservation pipeline: ingest
   workers, NSQ queues, Redis state storage, fixity checking, and restoration
   workflows.

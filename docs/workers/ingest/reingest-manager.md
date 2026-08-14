@@ -1,3 +1,9 @@
+---
+description: >-
+  How Preserv detects previously ingested bags, reuses existing UUIDs, and
+  skips files whose checksums have not changed.
+---
+
 # The Reingest Manager
 
 The reingest manager checks to see whether a bag has ever been ingested before. All bags have a unique intellectual object identifier in the format institution_identifier/bag_name. When we're ingesting a bag from the University of Virginia's receiving bucket called photos.tar, the intellectual object identifier for that bag will be virginia.edu/photos.

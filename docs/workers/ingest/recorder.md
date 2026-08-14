@@ -1,3 +1,9 @@
+---
+description: >-
+  The ingest_recorder writes objects, files, checksums, storage records, and
+  Premis events from Redis into the Registry.
+---
+
 # The Recorder
 
 The recorder records all metadata from the ingest in the Registry. It gets the metadata from Redis, where information about the object and files has been built up by the previous workers as they processed the ingest.

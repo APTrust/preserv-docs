@@ -1,3 +1,9 @@
+---
+description: >-
+  The shared framework, NSQ workflow, and error handling that every Preserv
+  worker inherits from the Base Worker.
+---
+
 # Overview
 
 All Preserv workers run in Docker containers on Amazon's ECS service, which adds and removes containers as the current workload requires.

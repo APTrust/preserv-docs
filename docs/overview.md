@@ -1,3 +1,9 @@
+---
+description: >-
+  Graphical overview of Preserv's privilege zones and how its ingest,
+  restoration, deletion, and fixity components communicate.
+---
+
 # System Overview
 
 Preservation services consists of the following components:

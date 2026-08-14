@@ -1,3 +1,9 @@
+---
+description: >-
+  How Preserv uses NSQ topics and channels to distribute ingest, restoration,
+  deletion, and fixity tasks to workers.
+---
+
 # NSQ
 
 NSQ is the queue service that tells all our workers what tasks need to be completed. This includes ingest, restoration, deletion and fixity workers.

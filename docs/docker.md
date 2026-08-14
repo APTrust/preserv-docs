@@ -1,3 +1,9 @@
+---
+description: >-
+  Building, tagging, and deploying the 17 Preserv Docker containers to AWS
+  Fargate via Makefile and CloudFormation.
+---
+
 # Docker
 
 All Preserv components run in Docker containers in Amazon's Fargate service. All except the three cron jobs, `ingest_bucket_reader`, `apt_queue` and `apt_queue_fixity`, scale automatically based on ECS triggers. The cron jobs don't need to scale because their workload is so light.

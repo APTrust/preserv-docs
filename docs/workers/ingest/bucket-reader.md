@@ -1,3 +1,9 @@
+---
+description: >-
+  The ingest_bucket_reader cron job scans depositor receiving buckets for new
+  bags and queues ingest WorkItems in NSQ.
+---
+
 # The Bucket Reader
 
 The bucket reader, ingest_bucket_reader, runs as a cron job inside its own container. It scans all receiving buckets belonging to all depositors for new items. (Items here means tar files containing BagIt bags for ingest.)

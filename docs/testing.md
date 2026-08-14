@@ -1,3 +1,9 @@
+---
+description: >-
+  Running Preserv's unit, integration, and end-to-end test suites with the
+  test.rb script and local service stack.
+---
+
 # Testing
 
 Because workflow pipelines in preservation services are long and involve many steps, it is essential to maintain a full set of unit, integration, and end-to-end tests. Without these, it's impossible to detect subtle regressions caused by new features or changes to settings.

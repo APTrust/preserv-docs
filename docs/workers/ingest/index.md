@@ -1,3 +1,9 @@
+---
+description: >-
+  Reference table of the ten APTrust ingest workers, their executables, and
+  the NSQ topics they read from and push to.
+---
+
 # Ingest Workers
 
 The ingest process consists of 10 workers: one is cron job and the rest are service workers whose tasks are orchestrated by NSQ.

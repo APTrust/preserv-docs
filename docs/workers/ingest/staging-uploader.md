@@ -1,3 +1,9 @@
+---
+description: >-
+  The ingest_staging_uploader unpacks tarred bags into the S3 staging bucket,
+  keying each file by its permanent UUID.
+---
+
 # The Staging Uploader
 
 The staging uploader, ingest_staging_uploader, unpacks a tarred bag from a receiving bucket and copies all of its files into an S3 staging bucket where other ingest workers can access them. For information about what's in the staging bucket and how keys are composed, see the [staging bucket](/components/s3/#staging-bucket) documentation.

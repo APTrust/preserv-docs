@@ -1,3 +1,9 @@
+---
+description: >-
+  The ingest_validator checks bags against the APTrust and BTR BagIt profiles
+  using metadata gathered into Redis.
+---
+
 # The Bag Validator
 
 The pre-fetch worker (ingest_pre_fetch) streams bags from a receiving bucket through a series of analytical functions, parsing manifests and tag files, and calculating checksums. It leaves the results of its work in Redis. (See [Querying Redis](/components/redis/#querying-redis) for examples of what those results look like.)

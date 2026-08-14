@@ -1,3 +1,9 @@
+---
+description: >-
+  The preservation verifier confirms every uploaded file is present and
+  correctly sized in preservation storage before recording.
+---
+
 # The Preservation Verifier
 
 The preservation verifier checks that all of the files copied by the preservation uploader are actually present in the preservation storage buckets. It issues a HEAD request for each file and ensures that the size matches. When possible, it also ensures that the etag matches the file's md5 checksum. (This is only possible for smaller files, not for large, mutli-part uploads.)

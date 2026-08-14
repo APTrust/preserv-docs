@@ -1,3 +1,9 @@
+---
+description: >-
+  How Preserv queues and runs sha256 fixity checks every 90 days on files in
+  S3 and Wasabi preservation storage.
+---
+
 # Fixity
 
 Preserv checks fixity on all files in S3 and Wasabi storage every 90 days. We do not run fixity checks on files in Glacier or Glacier Deep archives.
