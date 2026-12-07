@@ -96,7 +96,7 @@ This option is useful to manually test ingests, restorations and deletions. It's
 
 The bucket reader will find the bag in a few seconds and queue it for ingest. You can watch it go through at http://localhost:8080. The logins should be pre-populated.
 
-You can tail the logs in ~/tmp/logs to see what the workers are doing. And you can look directly into the Redis interim processing data. See [Querying Redis](/components/redis#querying-redis) for more info.
+You can tail the logs in ~/tmp/logs to see what the workers are doing. And you can look directly into the Redis interim processing data. See [Querying Redis](components/redis.md#querying-redis) for more info.
 
 To create some new bags and push them through the system, clone the dart-runner repo from https://github.com/APTrust/dart-runner and then at the command prompt:
 

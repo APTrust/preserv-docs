@@ -28,7 +28,7 @@ The worker also stores all of the essential medata it gathered in Redis. This in
 
 The next worker, the validator, will examine this data to ensure the bag is valid and can be ingested.
 
-For details on what the Redis data looks like, see the section on [Querying Redis](../../../components/redis/#querying-redis), which includes sample records.
+For details on what the Redis data looks like, see the section on [Querying Redis](../../components/redis.md#querying-redis), which includes sample records.
 
 ## Resource Usage
 

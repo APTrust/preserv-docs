@@ -8,7 +8,7 @@ description: >-
 
 The format identifier uses [Siegfried](https://www.itforarchivists.com/siegfried){target=_blank} to identify file formats based on byte sequence signatures in the [PRONOM](http://www.nationalarchives.gov.uk/pronom/){target=_blank} registry.
 
-It streams files one by one from the staging bucket through its identification algorithms and records the results in Redis. If you look at the [Redis file record](components/redis/#examining-a-file-record), you'll notice the following fields:
+It streams files one by one from the staging bucket through its identification algorithms and records the results in Redis. If you look at the [Redis file record](../../components/redis.md#examining-a-file-record), you'll notice the following fields:
 
 * file_format - this is the format as identified by the format identifier
 * format_identified_by - this will be either "siegfried," indicating that Siegfried match the file to an entry in the PRONOM registry, or "ext map," indicating that the file could not be matched, so it was identified by its extension.

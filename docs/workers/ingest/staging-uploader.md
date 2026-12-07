@@ -6,7 +6,7 @@ description: >-
 
 # The Staging Uploader
 
-The staging uploader, ingest_staging_uploader, unpacks a tarred bag from a receiving bucket and copies all of its files into an S3 staging bucket where other ingest workers can access them. For information about what's in the staging bucket and how keys are composed, see the [staging bucket](/components/s3/#staging-bucket) documentation.
+The staging uploader, ingest_staging_uploader, unpacks a tarred bag from a receiving bucket and copies all of its files into an S3 staging bucket where other ingest workers can access them. For information about what's in the staging bucket and how keys are composed, see the [staging bucket](../../components/s3.md#staging-bucket) documentation.
 
 By the time the staging uploader gets to work, tag files and manifests have already copied to the staging bucket under their own names (aptrust-info.txt, manifest-sha256.txt, etc.). The [metadata gatherer](pre-fetch.md) did this early on so it and other workers could access those metadata files as needed.
 

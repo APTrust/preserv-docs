@@ -6,7 +6,7 @@ description: >-
 
 # The Bag Validator
 
-The pre-fetch worker (ingest_pre_fetch) streams bags from a receiving bucket through a series of analytical functions, parsing manifests and tag files, and calculating checksums. It leaves the results of its work in Redis. (See [Querying Redis](/components/redis/#querying-redis) for examples of what those results look like.)
+The pre-fetch worker (ingest_pre_fetch) streams bags from a receiving bucket through a series of analytical functions, parsing manifests and tag files, and calculating checksums. It leaves the results of its work in Redis. (See [Querying Redis](../../components/redis.md#querying-redis) for examples of what those results look like.)
 
 After the pre-fetch worker completes, the bag validator, ingest_validator, examines all of the Redis data to ensure the following:
 
@@ -56,7 +56,7 @@ The ingest_validator is very fast, using minimal CPU, memory, and network bandwi
 
 The validator fetches manifests and tag manifests stored in the staging bucket. It verifies that the tag files conform to the BagIt profile, then compares the checksums in the manifests against the checksums stored in Redis.
 
-For info on the structure of a bag's interim data in the staging bucket, see the [Staging Bucket](/components/s3/#staging-bucket) overview.
+For info on the structure of a bag's interim data in the staging bucket, see the [Staging Bucket](../../components/s3.md#staging-bucket) overview.
 
 ## External Services
 

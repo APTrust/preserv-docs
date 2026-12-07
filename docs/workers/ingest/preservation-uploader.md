@@ -6,7 +6,7 @@ description: >-
 
 # The Preservation Uploader
 
-The preservation uploader copies files from the S3 staging bucket to long-term preservation storage, which may be another S3 bucket, a Glacier vault, or a Wasabi bucket. (See [Preservation Buckets](/components/s3/#preservation-buckets) for details on where they are.)
+The preservation uploader copies files from the S3 staging bucket to long-term preservation storage, which may be another S3 bucket, a Glacier vault, or a Wasabi bucket. (See [Preservation Buckets](../../components/s3.md#preservation-buckets) for details on where they are.)
 
 When copying to the main preservation bucket in Virginia, the uploader uses AWS's bucket-to-bucket copying. When copying to Wasabi or to any region outside of us-east-1, the uploader streams the file through the Docker container to preservation storage. Ideally, it would use bucket-to-bucket copying for other AWS regions, but bucket-to-bucket is unacceptably slow for inter-region copies.
 

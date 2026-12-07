@@ -57,4 +57,4 @@ If a worker has two `WORKERS` and a `BUFFER_SIZE` of 20, each go routine will ac
 | S3\_WASABI\_HOST\_VA | The hostname of Wasabi's Virginia S3 service. s3.us-east-1.wasabisys.com  |
 | S3\_WASABI\_KEY | The Access Key ID used to access Wasabi buckets.  |
 | S3\_WASABI\_SECRET | The Secret Access Key used to access Wasabi buckets.  |
-| STAGING\_BUCKET | The name of the AWS S3 bucket into which the [staging uploader](/workers/ingest/staging-uploader.md) copies the files it unpacks from tarred bags in the receiving buckets. The [format identifier](workers/ingest/format-identifier.md) and other workers will access files in this bucket during later stages of ingest. |
+| STAGING\_BUCKET | The name of the AWS S3 bucket into which the [staging uploader](workers/ingest/staging-uploader.md) copies the files it unpacks from tarred bags in the receiving buckets. The [format identifier](workers/ingest/format-identifier.md) and other workers will access files in this bucket during later stages of ingest. |
